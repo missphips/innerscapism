@@ -195,6 +195,62 @@ T = {
     'I help people and teams find clarity through creative practices. Innerscapism is where I make space for what gets lost when life moves fast: attention, curiosity, making things with our hands, and time with each other.':
         'Ajudo pessoas e equipas a encontrar clareza através de práticas criativas. O Innerscapism é onde crio espaço para aquilo que se perde quando a vida corre depressa: a atenção, a curiosidade, fazer coisas com as mãos e o tempo uns com os outros.',
 
+    'Eat, drink, draw & talk': 'Comer, beber, desenhar e conversar',
+    "A creative evening around the table: we eat, drink, draw together and ask the questions you don't usually get to ask. A small group, a shared table, pencils and good conversation.":
+        'Um serão criativo à volta da mesa: comemos, bebemos, desenhamos juntos e fazemos as perguntas que normalmente não temos oportunidade de fazer. Um pequeno grupo, uma mesa partilhada, lápis e boa conversa.',
+    'Creative walks': 'Caminhadas criativas',
+    # ---- clearer copy, December 2026
+    'Creative coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
+        'Sessões de coaching criativo, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
+    'Creative coaching, art and yoga sessions to help you find clarity, for yourself or with your team.':
+        'Sessões de coaching criativo, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa.',
+    '1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
+        'Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
+    'Book a free intro call': 'Marcar uma conversa inicial gratuita',
+    'Book a free intro call.': 'Marca uma conversa inicial gratuita.',
+    'See the sessions': 'Ver as sessões',
+    'Four ways to work with me.': 'Quatro formas de trabalhar comigo.',
+    "Each one uses creative practice to help you slow down, notice what's going on and find your next step. No artistic skill needed.":
+        'Cada uma usa a prática criativa para te ajudar a abrandar, reparar no que se passa e encontrar o próximo passo. Não é preciso jeito para a arte.',
+    '1:1 coaching': 'Coaching individual',
+    'Walking & drawing': 'Caminhar e desenhar',
+    'Dinner & conversation': 'Jantar e conversa',
+    'Yoga & art': 'Yoga e arte',
+    "Coaching sessions that use drawing, collage and conversation to untangle what's on your mind. For moments of change, loss or transition, when you need clarity or a new direction.":
+        'Sessões de coaching com desenho, colagem e conversa para desembaraçar o que tens na cabeça. Para momentos de mudança, perda ou transição, quando precisas de clareza ou de uma nova direção.',
+    'A slow, guided walk where we stop to look closely and draw what we notice. A simple way to clear your head and let your thoughts catch up.':
+        'Uma caminhada lenta e guiada, em que paramos para olhar com atenção e desenhar o que notamos. Uma forma simples de arejar a cabeça e deixar os pensamentos alcançar-te.',
+    "An intimate evening of food, drawing and the questions you don't usually get to ask. A small group, a shared table, real conversation.":
+        'Um serão intimista de comida, desenho e das perguntas que normalmente não temos oportunidade de fazer. Um pequeno grupo, uma mesa partilhada, conversa a sério.',
+    'Yoga and breathwork flowing into drawing and painting, ending with singing bowls and stillness. For when you need to reset body and mind.':
+        'Yoga e respiração que fluem para o desenho e a pintura, terminando com taças tibetanas e silêncio. Para quando precisas de reiniciar o corpo e a mente.',
+    "Dates and times vary. Send me a message and I'll share what's coming up or find a time that works for you.":
+        'As datas e os horários variam. Envia-me uma mensagem e partilho o que vem aí ou encontramos um momento que te sirva.',
+    'Ask about dates': 'Perguntar pelas datas',
+    'For teams': 'Para equipas',
+    'Any Experience can become a workshop for your team: a space to reflect, reconnect and have the conversations meetings rarely reach. On-site or remote, for 6 to 30 people.':
+        'Qualquer Experiência pode tornar-se um workshop para a tua equipa: um espaço para refletir, voltar a ligar-se e ter as conversas a que as reuniões raramente chegam. Presencial ou remoto, para 6 a 30 pessoas.',
+    'Plan a team session': 'Planear uma sessão de equipa',
+    'Not sure where to start?': 'Não sabes por onde começar?',
+    "Book a free 20-minute call. We'll talk about what you're looking for and find the right fit.":
+        'Marca uma conversa gratuita de 20 minutos. Falamos sobre o que procuras e encontramos o que faz mais sentido para ti.',
+    'The person behind Innerscapism: a certified grief coach, yoga teacher and lifelong artist, with a background in architecture and product teams.':
+        'A pessoa por trás do Innerscapism: coach de luto certificada, professora de yoga e artista desde sempre, com um percurso em arquitetura e equipas de produto.',
+    "I'm a certified grief coach, a yoga teacher and a lifelong artist. I help people and teams find clarity through art, movement and conversation.":
+        'Sou coach de luto certificada, professora de yoga e artista desde sempre. Ajudo pessoas e equipas a encontrar clareza através da arte, do movimento e da conversa.',
+    "I'm a certified grief coach, I recently completed a 200-hour yoga teacher training in Bali, and I'm a student at SPAT, the Portuguese Society of Art Therapy (Sociedade Portuguesa de Arte-Terapia).":
+        'Sou coach de luto certificada, concluí recentemente uma formação de professora de yoga de 200 horas em Bali, e sou estudante na SPAT, a Sociedade Portuguesa de Arte-Terapia.',
+    'The Experiences bring these threads together: coaching, art, movement and conversation, in Lisboa, Porto and online. No artistic skill needed, just curiosity.':
+        'As Experiências juntam estes fios: coaching, arte, movimento e conversa, em Lisboa, no Porto e online. Não é preciso jeito para a arte, só curiosidade.',
+    'Grief coaching': 'Coaching de luto',
+    "I'd like a session for myself.": 'Gostava de uma sessão para mim.',
+    "Tell me a little about what you're looking for. The call is free, takes 20 minutes and comes with no commitment.":
+        'Conta-me um pouco sobre o que procuras. A conversa é gratuita, dura 20 minutos e não tem qualquer compromisso.',
+    "Coaching, a walk, a table or a reset. Tell me which one you're curious about, and I'll share the next dates or find a time that works for you.":
+        'Coaching, uma caminhada, uma mesa ou um reset. Diz-me qual te desperta curiosidade, e partilho as próximas datas ou encontramos um momento que te sirva.',
+    "Any of the four Experiences can become a workshop for your team. Tell me a little about your team and what you'd like to make space for.":
+        'Qualquer uma das quatro Experiências pode tornar-se um workshop para a tua equipa. Conta-me um pouco sobre a tua equipa e aquilo para que gostavas de criar espaço.',
+
     # ---------------------------------------------------------- innerware
     'Innerware · Human-centred design and UX consulting · innerscapism': 'Innerware · Design centrado nas pessoas e consultoria de UX · innerscapism',
     'Innerware is human-centred design consulting: UX and product strategy, design systems and creative systems workshops for teams building products, services and technology. Remote, by enquiry.':
