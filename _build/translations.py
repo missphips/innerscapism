@@ -186,6 +186,15 @@ T = {
     'Art therapy studies': 'Estudos de arte-terapia',
     'Product teams': 'Equipas de produto',
 
+    # ---- bio, December 2026
+    'Helping people and teams find clarity through creative practices. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English: coaching, art and self-expression, workshops and yoga.':
+        'Ajudo pessoas e equipas a encontrar clareza através de práticas criativas. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês: coaching, arte e autoexpressão, workshops e yoga.',
+    'Helping people and teams find clarity through creative practices.': 'Ajudo pessoas e equipas a encontrar clareza através de práticas criativas.',
+    '1:1 and group sessions, in Portuguese and English.': 'Sessões individuais e em grupo, em português e inglês.',
+    'Coaching · Art & self-expression · Workshops · Yoga': 'Coaching · Arte e autoexpressão · Workshops · Yoga',
+    'I help people and teams find clarity through creative practices. Innerscapism is where I make space for what gets lost when life moves fast: attention, curiosity, making things with our hands, and time with each other.':
+        'Ajudo pessoas e equipas a encontrar clareza através de práticas criativas. O Innerscapism é onde crio espaço para aquilo que se perde quando a vida corre depressa: a atenção, a curiosidade, fazer coisas com as mãos e o tempo uns com os outros.',
+
     # ---------------------------------------------------------- innerware
     'Innerware · Human-centred design and UX consulting · innerscapism': 'Innerware · Design centrado nas pessoas e consultoria de UX · innerscapism',
     'Innerware is human-centred design consulting: UX and product strategy, design systems and creative systems workshops for teams building products, services and technology. Remote, by enquiry.':
