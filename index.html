@@ -32,8 +32,10 @@
   .hero-scrap .tape { top: -10px; left: 50%; transform: translateX(-50%) rotate(-6deg); }
   .badge-paper { background-color: oklch(93% 0.025 75); color: oklch(25% 0.02 40); padding: 26px 26px 24px; font-family: 'Fraunces', serif; font-size: 18px; line-height: 1.45; }
 
+  .btn-invert { text-decoration: none; display: inline-block; margin-top: 30px; padding: 14px 26px; background: oklch(97% 0.01 70); color: #a3453d; border: 1.5px solid oklch(97% 0.01 70); border-radius: 999px; font-size: 16px; transition: background 0.2s ease, color 0.2s ease; }
+  .btn-invert:hover { background: transparent; color: oklch(97% 0.01 70); }
   .band-langs { font-size: 17px; line-height: 1.6; color: oklch(97% 0.01 70); opacity: 0.92; max-width: 620px; margin: 18px auto 0; }
-  .hero-tags { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #a3453d; margin: 0 0 38px; line-height: 1.8; }
+  .hero-tags { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #a3453d; margin: 0 0 0; line-height: 1.8; }
   /* ---- Experiences tuck under the rust band ---- */
   .strip { position: relative; z-index: 1; }
   #experiences { position: relative; z-index: 0; margin-top: -48px; padding-top: 158px !important; }
@@ -129,9 +131,6 @@
       <h1 id="hero-title" style="font-family:'Fraunces', serif; font-weight: 500; font-size: 64px; line-height: 1.08; margin: 0 0 28px; max-width: 620px;">Making space for what makes us human.</h1>
       <p class="hero-sub" style="font-size: 21px; line-height: 1.55; color: oklch(38% 0.02 40); max-width: 540px; margin: 0 0 14px;">Helping people reconnect with themselves, rediscover purpose and explore creativity.</p>
       <p class="hero-tags">Coaching • Art as therapy • Somatic expression</p>
-      <div class="btn-row">
-        <a href="/contact" data-local="contact.html" class="btn-primary">Book a free intro call</a>
-      </div>
     </div>
     <div style="position: relative;">
       <img width="1080" height="740" src="assets/images/experiences/gathering.jpg" alt="Friends talking and laughing around a table with tea, food and a drawn circle" style="width: 100%; height: auto; aspect-ratio: 4/3; display:block; border-radius: 2px; object-fit: cover;">
@@ -147,6 +146,7 @@
     <p style="font-family:'Fraunces', serif; font-size: 40px; line-height: 1.3; max-width: 780px; margin: 0 auto; font-weight: 400;">Making the invisible visible.</p>
     <svg class="scribble-under" viewBox="0 0 240 14" aria-hidden="true"><path d="M2 8 C40 2 80 12 120 6 S200 3 238 9" fill="none" stroke="oklch(97% 0.01 70)" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/></svg>
     <p class="band-langs">1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.</p>
+    <a href="/contact" data-local="contact.html" class="btn-invert">Book a free intro call</a>
   </div>
 
   <!-- 3. EXPERIENCES -->
