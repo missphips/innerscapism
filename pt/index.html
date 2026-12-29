@@ -54,10 +54,9 @@
 
 
   /* ---- Closing ---- */
-  .collage { position: relative; width: min(100%, 300px); margin: 110px auto 56px; }
-  .closing-reminder { position: relative; width: 100%; transform: rotate(-2deg); filter: drop-shadow(0 12px 18px oklch(30% 0.03 40 / 0.14)); }
-  .closing-reminder .tape { top: -12px; left: 50%; transform: translateX(-50%) rotate(5deg); width: 84px; }
-  .closing-reminder .badge-paper { margin: 0; text-align: left; }
+  .hero-reminder { position: absolute; left: -44px; bottom: -40px; width: 240px; z-index: 2; transform: rotate(-3deg); filter: drop-shadow(0 12px 18px oklch(30% 0.03 40 / 0.16)); }
+  .hero-reminder .tape { top: -12px; left: 50%; transform: translateX(-50%) rotate(5deg); width: 84px; }
+  .hero-reminder .badge-paper { margin: 0; text-align: left; }
 
   /* ---- Responsive ---- */
   @media (max-width: 860px) {
@@ -81,8 +80,9 @@
     .section-pad { padding: 72px 18px 80px !important; }
     #experiences { padding-top: 112px !important; }
     .contact { padding: 0 18px 64px !important; }
-    .collage { width: min(100%, 260px); margin-top: 88px; margin-bottom: 44px; }
-    .closing-reminder .badge-paper { padding: 18px 18px 16px; font-size: 15px; }
+    .hero-reminder { left: -6px; bottom: -34px; width: 190px; }
+    .hero-reminder .badge-paper { padding: 16px 16px 14px; font-size: 14px; }
+    #contact { padding-top: 88px !important; }
   }
 </style>
 </head>
@@ -118,6 +118,7 @@
         <span class="tape"></span>
         <img width="522" height="700" class="torn" src="../assets/images/collage-paper.jpg" alt="Jornal rasgado e papel vermelho reunidos para uma colagem">
       </div>
+      <div class="hero-reminder"><span class="tape"></span><p class="badge-paper torn-note paper">Lembrete: o mundo continua mais lento do que o teu ecrã.</p></div>
     </div>
   </section>
 
@@ -183,10 +184,7 @@
   </section>
 
   <!-- 4. CLOSING -->
-  <section id="contact" class="contact" style="padding: 10px 64px 130px; text-align:center;" aria-labelledby="closing-title">
-    <div class="collage">
-      <div class="closing-reminder"><span class="tape"></span><p class="badge-paper torn-note paper">Lembrete: o mundo continua mais lento do que o teu ecrã.</p></div>
-    </div>
+  <section id="contact" class="contact" style="padding: 120px 64px 130px; text-align:center;" aria-labelledby="closing-title">
     <h2 id="closing-title" style="font-family:'Fraunces', serif; font-weight: 500; font-size: 44px; line-height: 1.15; margin: 0 auto 20px; max-width: 640px; text-wrap: balance;">Não sabes por onde começar?</h2>
     <p class="contact-desc" style="font-size: 18px; line-height: 1.65; color: oklch(40% 0.02 40); margin: 0 auto 34px; max-width: 560px;">Marca uma conversa gratuita de 20 minutos. Falamos sobre o que procuras e encontramos o que faz mais sentido para ti.</p>
     <a href="/pt/contact" data-local="contact.html" class="btn-primary">Marcar uma conversa inicial gratuita</a>
