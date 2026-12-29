@@ -199,6 +199,12 @@ T = {
     "A creative evening around the table: we eat, drink, draw together and ask the questions you don't usually get to ask. A small group, a shared table, pencils and good conversation.":
         'Um serão criativo à volta da mesa: comemos, bebemos, desenhamos juntos e fazemos as perguntas que normalmente não temos oportunidade de fazer. Um pequeno grupo, uma mesa partilhada, lápis e boa conversa.',
     'Creative walks': 'Caminhadas criativas',
+    # ---- hero, late December 2026
+    'Helping people reconnect with themselves, rediscover purpose and explore creativity.':
+        'Ajudo pessoas a reconectarem-se consigo mesmas, a redescobrir o seu propósito e a explorar a criatividade.',
+    'Coaching • Art as therapy • Somatic expression': 'Coaching • Arte como terapia • Expressão somática',
+    'Helping people reconnect with themselves, rediscover purpose and explore creativity. Coaching, art as therapy and somatic expression. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
+        'Ajudo pessoas a reconectarem-se consigo mesmas, a redescobrir o seu propósito e a explorar a criatividade. Coaching, arte como terapia e expressão somática. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
     # ---- clearer copy, December 2026
     'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
