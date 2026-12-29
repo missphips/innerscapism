@@ -40,29 +40,17 @@
   .strip { position: relative; z-index: 1; }
   #experiences { position: relative; z-index: 0; margin-top: -48px; padding-top: 158px !important; }
 
-  /* ---- Experiences: four cards as a 2 x 2 grid on wide screens ---- */
+  /* ---- Experiences: three cards in a row on wide screens ---- */
   @media (min-width: 1001px) {
-    .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 960px; gap: 72px 56px; }
-    .doors .door:nth-child(odd) { margin-top: 0; }
-    .doors .door:nth-child(even) { margin-top: 64px; }
-    .doors .door { padding: 26px 26px 34px; }
-    .doors .door-media img { aspect-ratio: 1 / 1; }
-    .doors .door-title { font-size: 34px; }
-    .doors .door-tag { font-size: 22px; }
-    .doors .door-note { font-size: 16.5px; }
+    .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1180px; gap: 48px 40px; }
+    .doors .door { margin-top: 0; padding: 24px 24px 32px; }
+    .doors .door:nth-child(2) { margin-top: 56px; }
+    .doors .door-title { font-size: 30px; }
+    .doors .door-tag { font-size: 20px; }
+    .doors .door-note { font-size: 16px; }
   }
   .doors .door-media img { aspect-ratio: 1 / 1; }
   .door-kind { font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: oklch(40% 0.02 40); margin: 2px 0 6px; }
-
-  /* ---- Testimonials ---- */
-  .quotes { margin: 104px auto 0; max-width: 1100px; text-align: center; }
-  .quotes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; text-align: left; max-width: 1100px; margin: 0 auto; align-items: start; }
-  .quote { margin: 0; padding: 30px 28px 26px; }
-  .quote:nth-child(1) { --tilt: -0.6deg; }
-  .quote:nth-child(2) { --tilt: 0.5deg; }
-  .quote:nth-child(3) { --tilt: -0.3deg; }
-  .quote blockquote { margin: 0 0 18px; font-family: 'Fraunces', serif; font-style: italic; font-size: 20px; line-height: 1.45; color: oklch(28% 0.02 40); }
-  .quote figcaption { font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: oklch(48% 0.02 40); padding-top: 14px; border-top: 1px dashed oklch(80% 0.02 50); }
 
 
   /* ---- Closing ---- */
@@ -77,8 +65,6 @@
     .hero { grid-template-columns: 1fr !important; padding: 48px 28px 64px !important; gap: 48px !important; }
     .about { grid-template-columns: 1fr !important; padding: 72px 28px !important; gap: 36px !important; }
     .section-pad { padding-left: 28px !important; padding-right: 28px !important; }
-    .quotes-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
-    .quotes .door:nth-child(n) { margin-top: 0 !important; }
   }
   @media (max-width: 600px) {
     .hero { padding: 36px 18px 56px !important; gap: 40px !important; }
@@ -95,8 +81,6 @@
     .about-copy p { font-size: 16px !important; }
     .section-pad { padding: 72px 18px 80px !important; }
     #experiences { padding-top: 112px !important; }
-    .quotes { margin-top: 72px; }
-    .quote blockquote { font-size: 18px; }
     .contact { padding: 0 18px 64px !important; }
     .collage { margin-top: 96px; margin-bottom: 56px; }
     .closing-reminder { right: -6px; top: -88px; width: 200px; }
@@ -153,7 +137,7 @@
   <section id="experiences" class="experiences paper section-pad" style="padding: 110px 64px 120px; background-color: oklch(94% 0.015 65); scroll-margin-top: 70px;" aria-labelledby="exp-title">
       <div style="text-align:center; margin: 0 auto 72px; max-width: 640px;">
       <p class="kicker">The Experiences</p>
-      <h2 id="exp-title" style="font-family:'Fraunces', serif; font-weight: 500; font-size: 44px; margin: 0 0 18px; line-height: 1.12;">Four ways to work with me.</h2>
+      <h2 id="exp-title" style="font-family:'Fraunces', serif; font-weight: 500; font-size: 44px; margin: 0 0 18px; line-height: 1.12;">Three ways to work with me.</h2>
       <p class="body-copy" style="margin: 0 auto; text-align: center;">Each one uses creative practice to help you slow down, notice what's going on and find your next step. No artistic skill needed.</p>
     </div>
 
@@ -172,24 +156,11 @@
         <div class="door-meta">1:1 · 60/90 min · In person in Lisboa or Porto, or online</div>
       </article>
 
-      <article class="door" id="inner-walks">
-        <div class="door-media">
-          <span class="tape"></span>
-          <img width="540" height="920" class="torn" style="object-position: top;" src="assets/images/experiences/walks.jpg" alt="Three people walking slowly, collaged on paper" loading="lazy" decoding="async">
-          <span class="door-num">02</span>
-        </div>
-        <h3 class="door-title"><span>Inner</span>Walks</h3>
-        <p class="door-kind">Creative walks</p>
-        <p class="door-tag">A different kind of walk.</p>
-        <p class="door-note">A slow, guided walk where we stop to look closely and draw what we notice. A simple way to clear your head and let your thoughts catch up.</p>
-        <div class="door-meta">1:1 or small groups (up to 8) · 2 hours · Lisboa or Porto</div>
-      </article>
-
       <article class="door" id="inner-tables">
         <div class="door-media">
           <span class="tape"></span>
           <img width="903" height="624" class="torn" src="assets/images/experiences/tables.jpg" alt="People drawing around a candlelit table with olives and tomatoes" loading="lazy" decoding="async">
-          <span class="door-num">03</span>
+          <span class="door-num">02</span>
         </div>
         <h3 class="door-title"><span>Inner</span>Tables</h3>
         <p class="door-kind">Eat, drink, draw &amp; talk</p>
@@ -202,7 +173,7 @@
         <div class="door-media">
           <span class="tape"></span>
           <img width="610" height="900" class="torn" src="assets/images/experiences/reset.jpg" alt="People stretching on mats beside large charcoal and paint drawings" loading="lazy" decoding="async">
-          <span class="door-num">04</span>
+          <span class="door-num">03</span>
         </div>
         <h3 class="door-title"><span>Inner</span>Reset</h3>
         <p class="door-kind">Yoga &amp; art</p>
@@ -231,25 +202,6 @@
     <h2 id="closing-title" style="font-family:'Fraunces', serif; font-weight: 500; font-size: 44px; line-height: 1.15; margin: 0 auto 20px; max-width: 640px; text-wrap: balance;">Not sure where to start?</h2>
     <p class="contact-desc" style="font-size: 18px; line-height: 1.65; color: oklch(40% 0.02 40); margin: 0 auto 34px; max-width: 560px;">Book a free 20-minute call. We'll talk about what you're looking for and find the right fit.</p>
     <a href="/contact" data-local="contact.html" class="btn-primary">Book a free intro call</a>
-
-    <!-- TESTIMONIALS -->
-    <section class="quotes" aria-labelledby="quotes-title">
-      <p class="kicker" id="quotes-title" style="margin-bottom: 36px;">In their words</p>
-      <div class="quotes-grid">
-        <figure class="quote door">
-          <blockquote>“This was, by far the best walk I’ve been to in a LONG time. Great to walk and see the beach and water. People were awesome and inclusive and time flew by. Thanks to the hosts for supporting this kind of fun.”</blockquote>
-          <figcaption>InnerWalks participant</figcaption>
-        </figure>
-        <figure class="quote door">
-          <blockquote>“It’s my second time going to the walk and I really love the vibe, people, locations and conversations that we have”</blockquote>
-          <figcaption>Returning InnerWalks participant</figcaption>
-        </figure>
-        <figure class="quote door">
-          <blockquote lang="es">“Filipa es una gran anfitriona y siempre nos hace sentirnos bien a los que asistimos a sus actividades.”</blockquote>
-          <figcaption>Alicia</figcaption>
-        </figure>
-      </div>
-    </section>
   </section>
 
   </main>

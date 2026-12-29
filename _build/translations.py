@@ -205,6 +205,11 @@ T = {
     'Coaching • Art as therapy • Somatic expression': 'Coaching • Arte como terapia • Expressão somática',
     'Helping people reconnect with themselves, rediscover purpose and explore creativity. Coaching, art as therapy and somatic expression. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Ajudo pessoas a reconectarem-se consigo mesmas, a redescobrir o seu propósito e a explorar a criatividade. Coaching, arte como terapia e expressão somática. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
+    'Three ways to work with me.': 'Três formas de trabalhar comigo.',
+    "Coaching, a table or a reset. Tell me which one you're curious about, and I'll share the next dates or find a time that works for you.":
+        'Coaching, uma mesa ou um reset. Diz-me qual te desperta curiosidade, e partilho as próximas datas ou encontramos um momento que te sirva.',
+    "Any of the three Experiences can become a workshop for your team. Tell me a little about your team and what you'd like to make space for.":
+        'Qualquer uma das três Experiências pode tornar-se um workshop para a tua equipa. Conta-me um pouco sobre a tua equipa e aquilo para que gostavas de criar espaço.',
     # ---- clearer copy, December 2026
     'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
