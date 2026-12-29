@@ -4,6 +4,7 @@
 # Testimonials stay in the words people wrote them.
 
 KEEP = {
+    '1:1 · 60/90 min · Online',
     'innerscapism', 'innerware', 'Innerware', 'Inner', 'Sessions', 'Walks', 'Tables', 'Reset',
     'Instagram', '.', 'Workshop', 'Workshops', 'Prompts', 'Alicia', '01', '02', '03', '04',
     'EN', 'PT', '·', 'UX', 'Yoga', 'Product ownership', '03 · Workshops', 'B · Workshops',
@@ -210,7 +211,6 @@ T = {
         'Coaching, uma mesa ou um reset. Diz-me qual te desperta curiosidade, e partilho as próximas datas ou encontramos um momento que te sirva.',
     "Any of the three Experiences can become a workshop for your team. Tell me a little about your team and what you'd like to make space for.":
         'Qualquer uma das três Experiências pode tornar-se um workshop para a tua equipa. Conta-me um pouco sobre a tua equipa e aquilo para que gostavas de criar espaço.',
-    '1:1 · 60/90 min · Online': '1:1 · 60/90 min · Online',
     # ---- clearer copy, December 2026
     'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
