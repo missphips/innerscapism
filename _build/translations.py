@@ -200,10 +200,10 @@ T = {
         'Um serão criativo à volta da mesa: comemos, bebemos, desenhamos juntos e fazemos as perguntas que normalmente não temos oportunidade de fazer. Um pequeno grupo, uma mesa partilhada, lápis e boa conversa.',
     'Creative walks': 'Caminhadas criativas',
     # ---- clearer copy, December 2026
-    'Creative coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
-        'Sessões de coaching criativo, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
-    'Creative coaching, art and yoga sessions to help you find clarity, for yourself or with your team.':
-        'Sessões de coaching criativo, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa.',
+    'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
+        'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
+    'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team.':
+        'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa.',
     '1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
     'Book a free intro call': 'Marcar uma conversa inicial gratuita',
