@@ -212,6 +212,17 @@ T = {
     "Any of the three Experiences can become a workshop for your team. Tell me a little about your team and what you'd like to make space for.":
         'Qualquer uma das três Experiências pode tornar-se um workshop para a tua equipa. Conta-me um pouco sobre a tua equipa e aquilo para que gostavas de criar espaço.',
     'A hand holding up a hand-drawn compass in a sunlit forest': 'Uma mão a segurar uma bússola desenhada à mão numa floresta com sol',
+    'Four ways to work with me.': 'Quatro formas de trabalhar comigo.',
+    'A group standing around a flip chart during a workshop': 'Um grupo de pé à volta de um quadro durante um workshop',
+    'Workshops for groups': 'Workshops para grupos',
+    'Create, reflect, connect.': 'Criar, refletir, ligar.',
+    'Creative workshops for groups and teams, shaped around what the group is going through. Art-making, reflection and conversation to reconnect with each other and see things more clearly.':
+        'Workshops criativos para grupos e equipas, pensados à medida do que o grupo está a viver. Criação artística, reflexão e conversa para voltar a ligar-se uns aos outros e ver as coisas com mais clareza.',
+    'Groups and teams of 6–30 · On-site or remote': 'Grupos e equipas de 6 a 30 pessoas · Presencial ou remoto',
+    "Book an Inner Workshop for your team, or turn any of the other Experiences into one. Tell me a little about your team and what you'd like to make space for.":
+        'Marca um Inner Workshop para a tua equipa, ou transforma qualquer uma das outras Experiências num. Conta-me um pouco sobre a tua equipa e aquilo para que gostavas de criar espaço.',
+    "Coaching, a table, a reset or a group workshop. Tell me which one you're curious about, and I'll share the next dates or find a time that works for you.":
+        'Coaching, uma mesa, um reset ou um workshop de grupo. Diz-me qual te desperta curiosidade, e partilho as próximas datas ou encontramos um momento que te sirva.',
     # ---- clearer copy, December 2026
     'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
