@@ -223,6 +223,11 @@ T = {
         'Marca um Inner Workshop para a tua equipa, ou transforma qualquer uma das outras Experiências num. Conta-me um pouco sobre a tua equipa e aquilo para que gostavas de criar espaço.',
     "Coaching, a table, a reset or a group workshop. Tell me which one you're curious about, and I'll share the next dates or find a time that works for you.":
         'Coaching, uma mesa, um reset ou um workshop de grupo. Diz-me qual te desperta curiosidade, e partilho as próximas datas ou encontramos um momento que te sirva.',
+    'Four women talking and laughing around a sunlit table with tea, flowers and drawings': 'Quatro mulheres a conversar e a rir à volta de uma mesa ao sol, com chá, flores e desenhos',
+    'Torn paper and newspaper scraps gathered for collage': 'Pedaços de papel e jornal rasgados, reunidos para colagem',
+    'A group gathered around a flip chart with drawings during a creative workshop': 'Um grupo à volta de um quadro com desenhos durante um workshop criativo',
+    'Four women holding tree pose together in a sunlit yoga studio': 'Quatro mulheres na postura da árvore, juntas, num estúdio de yoga ao sol',
+    'Hands drawing in sketchbooks around a wooden table with tea, flowers and watercolours': 'Mãos a desenhar em cadernos à volta de uma mesa de madeira com chá, flores e aguarelas',
     # ---- clearer copy, December 2026
     'Coaching, art and yoga sessions to help you find clarity, for yourself or with your team. 1:1 and group sessions in Lisboa, Porto and online, in Portuguese and English.':
         'Sessões de coaching, arte e yoga para te ajudar a encontrar clareza, para ti ou com a tua equipa. Sessões individuais e em grupo em Lisboa, no Porto e online, em português e inglês.',
